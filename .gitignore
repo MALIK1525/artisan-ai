@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+datasets/historical_artworks/*
+!datasets/historical_artworks/.gitkeep
